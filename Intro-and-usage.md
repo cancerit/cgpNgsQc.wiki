@@ -2,7 +2,7 @@
   
 
 ## cgpNgsQc
-Collection of code for checking NSG sequencing results, mainly written in Perl.
+Collection of code for checking NSG sequencing results.
 
 ### Modules
 * CompareGenotypes.pm
