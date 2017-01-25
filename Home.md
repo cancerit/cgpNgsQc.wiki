@@ -48,7 +48,9 @@ Collection of code for checking NSG sequencing results.
 
 * validate_sample_meta.pl
 
-    Validate sample meta data and corresponding bam files, upon successful validation, UUIDs will be assigned and md5sum of bam files will be produced. If the bam header satisfies pan-prostate bam header requirements (SQ lines and CL lines are checked for this) as well, it'll be labeled as 'pp-remapped', 'raw' if it does not.  
+    Validate sample meta data and corresponding bam files, upon successful validation, UUIDs will be assigned and md5sum of bam files will be produced. 
+
+    If the bam header satisfies pan-prostate bam header requirements (SQ lines and CL lines are checked for this) as well, it'll be labeled as 'pp-remapped', 'raw' if it does not.  
 
         Required parameters:
           -in          -i    Input file. First column must be DONOR_ID.
