@@ -4,7 +4,7 @@ Collection of code for checking NSG sequencing results.
 ### Modules
 * CompareGenotypes.pm
 * VerifyBamId.pm 
-* ValidateSampleMetaAndBamHeader.pm
+* [ValidateSampleMetaAndBamHeader.pm](https://github.com/cancerit/cgpNgsQc/wiki/ValidateSampleMetaAndBamHeader.pm)
 
 ### Executables
 * compareBamGenotypes.pl  
