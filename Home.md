@@ -1,6 +1,3 @@
-# Welcome to the cgpNgsQc wiki!
-  
-
 ## cgpNgsQc
 Collection of code for checking NSG sequencing results.
 
@@ -99,5 +96,3 @@ Collection of code for checking NSG sequencing results.
     * PL tag value must be one of the allowed values defined in SAM format (https://samtools.github.io/hts-specs/SAMv1.pdf)
     * SM tag value must be the corresponded Sample ID
     * All reads in the bam should have RG ID assigned, and the assigned ID must be declared in one of the RG lines in header
-
-
