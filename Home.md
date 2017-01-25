@@ -1,13 +1,17 @@
 ## cgpNgsQc
+
 Collection of code for checking NSG sequencing results.
 
 ### Modules
-* CompareGenotypes.pm
-* VerifyBamId.pm 
+
+* #### CompareGenotypes.pm
+
+* #### VerifyBamId.pm
+
 * [ValidateSampleMetaAndBamHeader.pm](https://github.com/cancerit/cgpNgsQc/wiki/ValidateSampleMetaAndBamHeader.pm)
 
 ### Executables
-* compareBamGenotypes.pl  
+* #### compareBamGenotypes.pl
 
     Compare a set of BAM files from the same donor.
 
@@ -24,7 +28,7 @@ Collection of code for checking NSG sequencing results.
         -man          -m  Full documentation.
         -version      -v  Shows version.
 
-* verifyBamHomChk.pl
+* #### verifyBamHomChk.pl
 
     Runs verify BAM
 
@@ -46,7 +50,7 @@ Collection of code for checking NSG sequencing results.
         -man      -m  Full documentation.
         -version  -v  Shows version.
 
-* validate_sample_meta.pl
+* #### validate_sample_meta.pl
 
     Validate sample meta data and corresponding bam files, upon successful validation, UUIDs will be assigned and md5sum of bam files will be produced. 
 
