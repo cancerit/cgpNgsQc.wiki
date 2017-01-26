@@ -2,90 +2,29 @@
 
 Collection of code for checking NSG sequencing results.
 
-### Modules
-
-* #### CompareGenotypes.pm
-
-* #### VerifyBamId.pm
-
-* [ValidateSampleMetaAndBamHeader.pm](https://github.com/cancerit/cgpNgsQc/wiki/ValidateSampleMetaAndBamHeader.pm)
 
 ### Executables
 * #### compareBamGenotypes.pl
 
-    Compare a set of BAM files from the same donor.
+    For usage: `compareBamGenotypes.pl -h`.
 
-        Required parameters:
-        -outdir       -o    Directory for output.
-        -tumour_bams  -tb   Tumour BAM file(s) to process.
-        -normal_bam   -nb   Normal BAM file to process.
-        
-        Optional parameters:
-        -json         -j  Output summary as JSON string '-' for STDOUT.
-        
-        Other:
-        -help         -h  Brief help message.
-        -man          -m  Full documentation.
-        -version      -v  Shows version.
+    Compare genotypes of a set of BAM files from the same donor and produces the fraction of matched genotypes. It also checks if the inferred genders are matched.
 
 * #### verifyBamHomChk.pl
 
+    For usage: `verifyBamHomChk.pl -h`.
+
     Runs verify BAM
 
-        Required parameters:
-        -outdir   -o  Directory for output
-        -bam      -b  BAM file to process
-
-        Optional parameters:
-        -snps     -s  VCF file of SNP locations as described here:
-                      http://genome.sph.umich.edu/wiki/VerifyBamID
-                      ([b]gzip compressed works too)
-                      defaults to included GRCh37 SNP6 loci.
-        -downsamp -d  Subsample the SNPs at rate of 1 in X [1]
-        -ascat    -a  Exclude LOH regions based on ASCAT segments file []
-        -json     -j  Output summary as JSON string '-' for STDOUT.
-
-        Other:
-        -help     -h  Brief help message.
-        -man      -m  Full documentation.
-        -version  -v  Shows version.
 
 * #### validate_sample_meta.pl
+
+    For usage: `validate_sample_meta.pl -h`.
 
     Validate sample meta data and corresponding bam files, upon successful validation, UUIDs will be assigned and md5sum of bam files will be produced. 
 
     If the bam header satisfies pan-prostate bam header requirements (SQ lines and CL lines are checked for this) as well, it'll be labeled as 'pp-remapped', 'raw' if it does not.  
 
-        Required parameters:
-          -in          -i    Input file. First column must be DONOR_ID.
-          -out         -o    Output file (It'll be in the format as specified with '-format'.
-                             Extension name will be added when missing).
-          -format      -f    Input file format (xlsx, xls or tsv. Optional, default to tsv).
-          -check-all   -a    Optional, check all reads in a bam instead of the first million reads.
-                             Use when some of RG IDs were not found in the first million reads.
-
-        Other:
-          -help        -h    Brief help message.
-          -man         -m    Full documentation.
-          -version     -v    Shows version.
-
-        OPTIONS
-
-          -input       Input file name. The input can be in tsv, xlsx or xls format.
-                       First line will be taken as header (column names) 
-                       if it starts with '#' or 'Donor_ID', otherwise it'll be considered as no header.
-          -out         Output file name. 
-                       It'll be in the format as specified with '-format'.
-                       Appropriate extension name will be added if it's missing.
-                       On a successful validation, if input format is 'xls' or 'xlsx', 
-                       an tsv file will be generated as well.
-          -format      Input file format [tsv|xlsx|xls]. Default to 'tsv'.
-          -check-all   Check all reads in a bam to validate read groups.
-                       Optional, use when reads of a read group are NOT in the first million reads.
-          -help        Prints the help for this script
-          -man         Prints the man page for this script
-
-  
     **A successful validation requires following fields in the input file:**
 
     * Donor ID
