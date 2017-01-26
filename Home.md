@@ -97,7 +97,7 @@ Collection of code for checking NSG sequencing results.
     **Bam requirements:**
 
     * The bam should have Read Group (RG) line(s), and each has ID tag, library (LB) tag, platform (PL) tag and sample (SM) tag
-    * ID tag value must be unique, and there must be reads in the bam been signed with the ID. The script will check the first million reads to validate this, but you can use "-check-all" option if you suspect that reads of some IDs are after 1 million reads
+    * ID tag value must be unique, and there must be reads in the bam been signed with the ID. The script will check the first million reads to validate this, but you can use "-check-all" option if you suspect that reads of some IDs only appears after 1 million reads
     * PL tag value must be one of the allowed values defined in SAM format (https://samtools.github.io/hts-specs/SAMv1.pdf)
     * SM tag value must be the corresponded Sample ID
     * All reads in the bam should have RG ID assigned, and the assigned ID must be declared in one of the RG lines in header
