@@ -39,4 +39,4 @@ Collection of code for checking NSG sequencing results.
     * ID tag value must be unique, and reads been assigned with the ID must exist in the bam
     * PL tag value must be 'ILLUMINA', as we don't support other platforms yet
     * SM tag value must be the corresponded Sample ID
-    * All reads in the bam should have RG ID assigned, and the assigned ID must be declared in one of the RG lines in header
+    * All reads in the bam should have RG ID assigned, and the assigned ID must be declared in one of the RG lines in the header
