@@ -31,6 +31,7 @@ Collection of code for checking NSG sequencing results.
     * Tissue ID
     * Sample ID (should be unique as well)
     * is_normal (Y/N, Yes/No, indicate if a sample is normal sample or not a normal sample, ie: a tumour sample)
+    * is_normal_for_donor (Y/Yes or blank, indicate if a sample is used as the matched normal for all other samples of the donor)
     * relative_file_path (an existing bam file, with at least a million reads and satisfying **requirements** below)
 
     **Bam requirements:**
