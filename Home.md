@@ -25,7 +25,7 @@ Collection of code for checking NSG sequencing results.
 
     If the bam header satisfies pan-prostate bam header requirements (SQ lines and CL lines are checked for this) as well, it'll be labeled as 'pp-remapped', 'raw' if it does not.  
 
-    **A successful validation requires following fields in the input file:**
+    #### A successful validation requires following fields in the input file:
 
     * Donor ID
     * Tissue ID
