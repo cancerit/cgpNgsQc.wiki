@@ -34,7 +34,7 @@ Collection of code for checking NSG sequencing results.
     * is_normal_for_donor (Y/Yes or blank, indicate if a sample is used as the matched normal for all other samples of the donor)
     * relative_file_path (an existing bam file, with at least a million reads and satisfying **requirements** below)
 
-    **Bam requirements:**
+    #### Bam requirements:
 
     * The bam should have Read Group (RG) line(s). Each RG line has ID tag, library (LB) tag, platform (PL) tag and sample (SM) tag
     * ID tag value must be unique, and reads been assigned with the ID must exist in the bam
